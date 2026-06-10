@@ -7,19 +7,6 @@
 
 ## Overview
 
-This repository contains all processed datasets, analysis code, and figures for the AfterDark study — a within-subjects thermophysiology experiment investigating how evening illuminance intensity shapes core body temperature (CBT), melatonin secretion, skin temperature, and cardiac autonomic activity across the full evening-to-overnight cycle.
-
-**Design:** Within-subjects repeated-measures crossover · n=16 enrolled · n=15 primary sample  
-**Conditions:** 1, 10, 100, 1000 lx photopic (~1, 10, 70, 595 lx melanopic EDI; CIE S 026:2018)  
-**Sessions:** Four 5-hour evening sessions per participant, anchored to habitual bedtime (HBT)  
-**Measurements:** Continuous ingestible capsule CBT · skin temperature (iButton) · salivary melatonin (10 TP/session) · ECG/HRV (ABPMpro) · ActTrust light/actigraphy · environmental sensors · subjective scales  
-**Overnight:** CBT monitoring continued into home sleep environment (HBT+90 to HBT+450 min)  
-**Setting:** SenseLab, TUM Munich · July–October 2023
-
-**Companion paper:** Reitmeyer et al. (2025) — Non-linear effects of evening light on cognitive performance (same dataset, same sessions)
-https://www.biorxiv.org/content/10.1101/2025.03.16.643585v1
-
-## Overview 
 This repository contains the processed datasets, analysis code, and figures for the **AfterDark** study, a within-subjects thermophysiology experiment investigating how evening illuminance intensity shapes core body temperature (CBT), peripheral skin temperature, melatonin secretion, and cardiac autonomic activity across the evening-to-overnight cycle. 
 
 **Design:** Within-subjects repeated-measures crossover · n = 16 enrolled · n = 15 primary analytical sample 
