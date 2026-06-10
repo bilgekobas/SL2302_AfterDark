@@ -1,24 +1,37 @@
 # AfterDark 
 ## Evening illuminance shapes thermoregulatory preparation for sleep: a within-subjects study of core body temperature, peripheral vasodilation, melatonin, and cardiac autonomic activity 
-**Authors:** Bilge Kobas, Amelie Reitmayer, Thomas Auer, Siobhan Rockcastle, and Manuel Spitschan 
+
+**Authors:** Bilge Kobas, Amelie Reitmayer, Thomas Auer, Siobhan Rockcastle, and Manuel Spitschan
+
 **GitHub contributors:** [@bilgekobas](https://github.com/bilgekobas), [@AmelieKath](https://github.com/AmelieKath), [@spitschan](https://github.com/spitschan)
 
 ---
 
 ## Overview
 
-This repository contains the processed datasets, analysis code, and figures for the **AfterDark** study, a within-subjects thermophysiology experiment investigating how evening illuminance intensity shapes core body temperature (CBT), peripheral skin temperature, melatonin secretion, and cardiac autonomic activity across the evening-to-overnight cycle. 
+This repository contains the processed datasets, analysis code, and figures for the AfterDark study, a within-subjects thermophysiology experiment investigating how evening illuminance intensity shapes core body temperature (CBT), peripheral skin temperature, melatonin secretion, and cardiac autonomic activity across the evening-to-overnight cycle.
 
 **Design:** Within-subjects repeated-measures crossover · n = 16 enrolled · n = 15 primary analytical sample 
+
 **Conditions:** 1, 10, 100, and 1000 lx photopic illuminance, corresponding approximately to 1, 10, 70, and 595 lx melanopic EDI according to CIE S 026:2018 
+
 **Sessions:** Four 5-hour evening laboratory sessions per participant, anchored to habitual bedtime (HBT) 
+
 **Measurements:** Continuous ingestible-capsule CBT · skin temperature via iButton sensors · salivary melatonin at 10 time points per session · ECG/HRV via ABPMpro · ActTrust light exposure and actigraphy · environmental sensors · subjective scales 
+
 **Overnight monitoring:** CBT monitoring continued in the home sleep environment from HBT + 90 min to HBT + 450 min 
+
 **Setting:** SenseLab, Technical University of Munich, Munich, Germany · July–October 2023 
+
 **Companion paper:** Reitmayer et al. (2025), *Non-linear effects of evening light on cognitive performance*, uses the same dataset and experimental sessions. 
+
 Preprint: [https://www.biorxiv.org/content/10.1101/2025.03.16.643585v1](https://www.biorxiv.org/content/10.1101/2025.03.16.643585v1) 
+
 Companion repository: [tscnlab/ReitmayerEtAl_bioRxiv_2025](https://github.com/tscnlab/ReitmayerEtAl_bioRxiv_2025)
+
 ---
+
+
 
 ## Repository structure
 
@@ -160,7 +173,7 @@ Within-subjects Cohen's d: mean within-person difference ÷ SD of differences.
 | Issue | Fix |
 |-------|-----|
 | P111: absent melatonin (non-responder) | Excluded from all primary analyses |
-| P112: melatonin tube swap (10 lx / 100 lx) | Corrected in `01_melatonin_pipeline.py`; Supp. Note S1 |
+| P112: melatonin tube swap (10 lx / 100 lx) | Corrected in `01_melatonin_pipeline.py` |
 | P101/P113: CBT file ordering | Matched by session date in `00_build_cbt_master.py` |
 | CBT timestamp misalignment | Hour-level correction in `data/raw_source/cbt-aligned/` |
 | 9 overnight sessions excluded | `overnight_concern` flag in `cbt_master.csv`; Supp. Table S3 |
