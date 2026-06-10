@@ -1,0 +1,326 @@
+Folder PATH listing for volume Local Disk
+Volume serial number is 04A2-102A
+C:.
+¦   .gitignore
+¦   CHANGELOG.md
+¦   folder_structure.txt
+¦   README.md
+¦   requirements.txt
+¦   
++---code
+¦   +---00_preprocessing
+¦   ¦       00_build_cbt_master.py
+¦   ¦       
+¦   +---01_analyses
+¦   ¦       01_hrv_pipeline.py
+¦   ¦       01_lme_analyses.py
+¦   ¦       01_melatonin_pipeline.py
+¦   ¦       01_overnight_metrics.py
+¦   ¦       
+¦   +---02_plots
+¦   ¦       02_dissertation_figure.py
+¦   ¦       02_figures.py
+¦   ¦       
+¦   +---ecg_processing
+¦           00_batch_convert_edf_to_csv_edfio.py
+¦           01_afterdark_ecg_hrv_scipy.py
+¦           README.md
+¦           xx_batch_convert_edf_to_csv_pyedflib.py
+¦           
++---data
+¦   +---analysis_datasets
+¦   ¦       climate_data.csv
+¦   ¦       hrv_insession_5min.csv
+¦   ¦       hrv_session_metrics.csv
+¦   ¦       insession_surveys.csv
+¦   ¦       melatonin_session_metrics.csv
+¦   ¦       overnight_metrics.csv
+¦   ¦       participants_metadata.csv
+¦   ¦       README.md
+¦   ¦       session_cbt_timing.csv
+¦   ¦       skin_temp_session.csv
+¦   ¦       sleep_diary.csv
+¦   ¦       
+¦   +---qc
+¦   ¦       qc_correlation_matrix_data.csv
+¦   ¦       qc_melatonin_cbt_combined.csv
+¦   ¦       qc_melatonin_raw_timecourse.csv
+¦   ¦       README.md
+¦   ¦       
+¦   +---raw_processed
+¦   ¦       cbt_master.csv
+¦   ¦       insession_cbt_1min.csv
+¦   ¦       README.md
+¦   ¦       sleep_cbt_1min.csv
+¦   ¦       transit_cbt_1min.csv
+¦   ¦       
+¦   +---raw_source
+¦       ¦   melatonin_raw_ria_results.xlsx
+¦       ¦   participants_metadata.csv
+¦       ¦   README.md
+¦       ¦   session_metadata.csv
+¦       ¦   
+¦       +---cbt-aligned
+¦       ¦       01_AllCBT_cal_ingestion_hour_aligned.csv
+¦       ¦       alignment_residual_after_hour_shift.png
+¦       ¦       all_sessions_temperature_around_detected_ingestion.png
+¦       ¦       cbt_hour_alignment_summary.csv
+¦       ¦       cbt_ingestion_detection_and_hour_shift_by_session.csv
+¦       ¦       cbt_sessions_for_manual_review.csv
+¦       ¦       fix_allcbt_timestamps_by_ingestion_hour.py
+¦       ¦       README.md
+¦       ¦       timestamp_correction_hours_distribution.png
+¦       ¦       timestamp_correction_hour_counts.csv
+¦       ¦       
+¦       +---cbt-raw
+¦       ¦       101a_BodyCap_formatted_cal.csv
+¦       ¦       101b_BodyCap_formatted_cal.csv
+¦       ¦       101c_BodyCap_formatted_cal.csv
+¦       ¦       101d_BodyCap_formatted_cal.csv
+¦       ¦       102a_BodyCap_formatted_cal.csv
+¦       ¦       102b_BodyCap_formatted_cal.csv
+¦       ¦       102c_BodyCap_formatted_cal.csv
+¦       ¦       102d_BodyCap_formatted_cal.csv
+¦       ¦       103a_BodyCap_formatted_cal.csv
+¦       ¦       103b_BodyCap_formatted_cal.csv
+¦       ¦       103c_BodyCap_formatted_cal.csv
+¦       ¦       103d_BodyCap_formatted_cal.csv
+¦       ¦       104a_BodyCap_formatted_cal.csv
+¦       ¦       104b_BodyCap_formatted_cal.csv
+¦       ¦       104c_BodyCap_formatted_cal.csv
+¦       ¦       104d_BodyCap_formatted_cal.csv
+¦       ¦       105a_BodyCap_formatted_cal.csv
+¦       ¦       105b_BodyCap_formatted_cal.csv
+¦       ¦       105c_BodyCap_formatted_cal.csv
+¦       ¦       105d_BodyCap_formatted_cal.csv
+¦       ¦       106a_BodyCap_formatted_cal.csv
+¦       ¦       106b_BodyCap_formatted_cal.csv
+¦       ¦       106c_BodyCap_formatted_cal.csv
+¦       ¦       106d_BodyCap_formatted_cal.csv
+¦       ¦       107a_BodyCap_formatted_cal.csv
+¦       ¦       107b_BodyCap_formatted_cal.csv
+¦       ¦       107c_BodyCap_formatted_cal.csv
+¦       ¦       107d_BodyCap_formatted_cal.csv
+¦       ¦       108a_BodyCap_formatted_cal.csv
+¦       ¦       108b_BodyCap_formatted_cal.csv
+¦       ¦       108c_BodyCap_formatted_cal.csv
+¦       ¦       108d_BodyCap_formatted_cal.csv
+¦       ¦       109a_BodyCap_formatted_cal.csv
+¦       ¦       109b_BodyCap_formatted_cal.csv
+¦       ¦       109c_BodyCap_formatted_cal.csv
+¦       ¦       109d_BodyCap_formatted_cal.csv
+¦       ¦       110a_BodyCap_formatted_cal.csv
+¦       ¦       110b_BodyCap_formatted_cal.csv
+¦       ¦       110c_BodyCap_formatted_cal.csv
+¦       ¦       110d_BodyCap_formatted_cal.csv
+¦       ¦       111a_BodyCap_formatted_cal.csv
+¦       ¦       111b_BodyCap_formatted_cal.csv
+¦       ¦       111c_BodyCap_formatted_cal.csv
+¦       ¦       111d_BodyCap_formatted_cal.csv
+¦       ¦       112a_BodyCap_formatted_cal.csv
+¦       ¦       112b_BodyCap_formatted_cal.csv
+¦       ¦       112c_BodyCap_formatted_cal.csv
+¦       ¦       112d_BodyCap_formatted_cal.csv
+¦       ¦       113a_BodyCap_formatted_cal.csv
+¦       ¦       113b_BodyCap_formatted_cal.csv
+¦       ¦       113c_BodyCap_formatted_cal.csv
+¦       ¦       113d_BodyCap_formatted_cal.csv
+¦       ¦       114a_BodyCap_formatted_cal.csv
+¦       ¦       114b_BodyCap_formatted_cal.csv
+¦       ¦       114c_BodyCap_formatted_cal.csv
+¦       ¦       114d_BodyCap_formatted_cal.csv
+¦       ¦       115a_BodyCap_formatted_cal.csv
+¦       ¦       115b_BodyCap_formatted_cal.csv
+¦       ¦       115c_BodyCap_formatted_cal.csv
+¦       ¦       115d_BodyCap_formatted_cal.csv
+¦       ¦       116a_BodyCap_formatted_cal.csv
+¦       ¦       116b_BodyCap_formatted_cal.csv
+¦       ¦       116c_BodyCap_formatted_cal.csv
+¦       ¦       116d_BodyCap_formatted_cal.csv
+¦       ¦       
+¦       +---ecg
+¦       ¦   +---CSV_from_EDF
+¦       ¦   ¦       101b_ABPMpro.csv
+¦       ¦   ¦       101c_ABPMpro.csv
+¦       ¦   ¦       101d_ABPMpro.csv
+¦       ¦   ¦       102a_ABPMpro.csv
+¦       ¦   ¦       102b_ABPMpro.csv
+¦       ¦   ¦       102c_ABPMpro.csv
+¦       ¦   ¦       102d_ABPMpro.csv
+¦       ¦   ¦       103a_ABPMpro.csv
+¦       ¦   ¦       103b_ABPMpro.csv
+¦       ¦   ¦       103c_ABPMpro.csv
+¦       ¦   ¦       103d_ABPMpro.csv
+¦       ¦   ¦       104b_ABPMpro.csv
+¦       ¦   ¦       104c_ABPMpro.csv
+¦       ¦   ¦       104d_ABPMpro.csv
+¦       ¦   ¦       105a_ABPMpro.csv
+¦       ¦   ¦       105b_ABPMpro.csv
+¦       ¦   ¦       105c_ABPMpro.csv
+¦       ¦   ¦       105d_ABPMpro.csv
+¦       ¦   ¦       106a_ABPMpro.csv
+¦       ¦   ¦       106b_ABPMpro.csv
+¦       ¦   ¦       106c_ABPMpro.csv
+¦       ¦   ¦       106d_ABPMpro.csv
+¦       ¦   ¦       107a_ABPMpro.csv
+¦       ¦   ¦       107b_ABPMpro.csv
+¦       ¦   ¦       107c_ABPMpro.csv
+¦       ¦   ¦       107d_ABPMpro.csv
+¦       ¦   ¦       108a_ABPMpro.csv
+¦       ¦   ¦       108c_ABPMpro.csv
+¦       ¦   ¦       108d_ABPMpro_1.csv
+¦       ¦   ¦       108d_ABPMpro_2.csv
+¦       ¦   ¦       108_ABPMpro.csv
+¦       ¦   ¦       109a_ABPMpro.csv
+¦       ¦   ¦       109b_ABPMpro.csv
+¦       ¦   ¦       109c_ABPMpro.csv
+¦       ¦   ¦       109d_ABPMpro.csv
+¦       ¦   ¦       110a_ABPMpro.csv
+¦       ¦   ¦       110b_ABPMpro.csv
+¦       ¦   ¦       110c_ABPMpro.csv
+¦       ¦   ¦       110d_ABPMpro.csv
+¦       ¦   ¦       111a_ABPMpro.csv
+¦       ¦   ¦       111b_ABPMpro.csv
+¦       ¦   ¦       111d_ABPMpro.csv
+¦       ¦   ¦       112a_ABPMpro.csv
+¦       ¦   ¦       112b_ABPMpro.csv
+¦       ¦   ¦       112c_ABPMpro.csv
+¦       ¦   ¦       112d_ABPMpro.csv
+¦       ¦   ¦       113a 09112923.csv
+¦       ¦   ¦       113b_ABPMpro.csv
+¦       ¦   ¦       113c_ABPMpro.csv
+¦       ¦   ¦       113d_ABPMpro.csv
+¦       ¦   ¦       114a_ABPMpro.csv
+¦       ¦   ¦       114b_ABPMpro.csv
+¦       ¦   ¦       114c_ABPMpro.csv
+¦       ¦   ¦       114d_ABPMpro.csv
+¦       ¦   ¦       115a_ABPMpro.csv
+¦       ¦   ¦       115b_ABPMpro.csv
+¦       ¦   ¦       115c_ABPMpro.csv
+¦       ¦   ¦       115d_ABPMpro.csv
+¦       ¦   ¦       116a_ABPMpro.csv
+¦       ¦   ¦       116b_ABPMpro.csv
+¦       ¦   ¦       116c_ABPMpro.csv
+¦       ¦   ¦       116d_ABPMpro.csv
+¦       ¦   ¦       conversion_summary.csv
+¦       ¦   ¦       
+¦       ¦   +---edf
+¦       ¦           101b_ABPMpro.edf
+¦       ¦           101c_ABPMpro.edf
+¦       ¦           101d_ABPMpro.edf
+¦       ¦           102a_ABPMpro.edf
+¦       ¦           102b_ABPMpro.edf
+¦       ¦           102c_ABPMpro.edf
+¦       ¦           102d_ABPMpro.edf
+¦       ¦           103a_ABPMpro.edf
+¦       ¦           103b_ABPMpro.edf
+¦       ¦           103c_ABPMpro.edf
+¦       ¦           103d_ABPMpro.edf
+¦       ¦           104b_ABPMpro.edf
+¦       ¦           104c_ABPMpro.edf
+¦       ¦           104d_ABPMpro.edf
+¦       ¦           105a_ABPMpro.edf
+¦       ¦           105b_ABPMpro.edf
+¦       ¦           105c_ABPMpro.edf
+¦       ¦           105d_ABPMpro.edf
+¦       ¦           106a_ABPMpro.edf
+¦       ¦           106b_ABPMpro.edf
+¦       ¦           106c_ABPMpro.edf
+¦       ¦           106d_ABPMpro.edf
+¦       ¦           107a_ABPMpro.edf
+¦       ¦           107b_ABPMpro.edf
+¦       ¦           107c_ABPMpro.edf
+¦       ¦           107d_ABPMpro.edf
+¦       ¦           108a_ABPMpro.edf
+¦       ¦           108c_ABPMpro.edf
+¦       ¦           108d_ABPMpro_1.edf
+¦       ¦           108d_ABPMpro_2.edf
+¦       ¦           108_ABPMpro.edf
+¦       ¦           109a_ABPMpro.edf
+¦       ¦           109b_ABPMpro.edf
+¦       ¦           109c_ABPMpro.edf
+¦       ¦           109d_ABPMpro.edf
+¦       ¦           110a_ABPMpro.edf
+¦       ¦           110b_ABPMpro.edf
+¦       ¦           110c_ABPMpro.edf
+¦       ¦           110d_ABPMpro.edf
+¦       ¦           111a_ABPMpro.edf
+¦       ¦           111b_ABPMpro.edf
+¦       ¦           111d_ABPMpro.edf
+¦       ¦           112a_ABPMpro.edf
+¦       ¦           112b_ABPMpro.edf
+¦       ¦           112c_ABPMpro.edf
+¦       ¦           112d_ABPMpro.edf
+¦       ¦           113a 09112923.edf
+¦       ¦           113b_ABPMpro.edf
+¦       ¦           113c_ABPMpro.edf
+¦       ¦           113d_ABPMpro.edf
+¦       ¦           114a_ABPMpro.edf
+¦       ¦           114b_ABPMpro.edf
+¦       ¦           114c_ABPMpro.edf
+¦       ¦           114d_ABPMpro.edf
+¦       ¦           115a.edf
+¦       ¦           115b_ABPMpro.edf
+¦       ¦           115c_ABPMpro.edf
+¦       ¦           115d_ABPMpro.edf
+¦       ¦           116a.edf
+¦       ¦           116b_ABPMpro.edf
+¦       ¦           116c_ABPMpro.edf
+¦       ¦           116d.edf
+¦       ¦           
+¦       +---environmental
+¦       ¦       00_acttrust_chair_raw.txt
+¦       ¦       00_acttrust_sofa_raw.txt
+¦       ¦       00_climate_raw.csv
+¦       ¦       
+¦       +---surveys
+¦               daily_logs_food_caffeine_alcohol.csv
+¦               kss_panas_symptoms_raw_redcap.csv
+¦               sleep_diary_raw_redcap.csv
+¦               surveys_pvt_thermal_intermediate.csv
+¦               
++---figures
+    +---manuscript
+    ¦       fig0b_crossover_design.pdf
+    ¦       fig0b_crossover_design.png
+    ¦       fig0_session_timeline.pdf
+    ¦       fig0_session_timeline.png
+    ¦       fig1_insession_cbt.pdf
+    ¦       fig1_insession_cbt.png
+    ¦       fig2_skin_temperature.pdf
+    ¦       fig2_skin_temperature.png
+    ¦       fig3_overnight_cbt.pdf
+    ¦       fig3_overnight_cbt.png
+    ¦       fig4_overnight_metrics.pdf
+    ¦       fig4_overnight_metrics.png
+    ¦       fig5_melatonin_mechanism.pdf
+    ¦       fig5_melatonin_mechanism.png
+    ¦       fig6_full_profile.pdf
+    ¦       fig6_full_profile.png
+    ¦       fig7_melatonin_cbt.pdf
+    ¦       fig7_melatonin_cbt.png
+    ¦       figS3_correlation_heatmap.pdf
+    ¦       figS3_correlation_heatmap.png
+    ¦       fig_dissertation_temporal_footprint.pdf
+    ¦       fig_dissertation_temporal_footprint.png
+    ¦       fig_hr_hrv.pdf
+    ¦       fig_hr_hrv.png
+    ¦       
+    +---qc
+            cbt_P101.png
+            cbt_P102.png
+            cbt_P103.png
+            cbt_P104.png
+            cbt_P105.png
+            cbt_P106.png
+            cbt_P107.png
+            cbt_P108.png
+            cbt_P109.png
+            cbt_P110.png
+            cbt_P111.png
+            cbt_P112.png
+            cbt_P113.png
+            cbt_P114.png
+            cbt_P115.png
+            cbt_P116.png
+            

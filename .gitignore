@@ -1,0 +1,44 @@
+# ── Raw data (not included — participant privacy) ─────────────────────────────
+raw_data/
+data/raw_edf/
+data/raw_cbt/
+data/raw_melatonin/
+*.edf
+*.EDF
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+edfconvert_env/
+venv/
+env/
+.venv/
+*.egg-info/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Intermediate / scratch files ─────────────────────────────────────────────
+*.pkl
+*.tmp
+*.log
+*.bak
+scratch/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ── Editor ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ── Build ────────────────────────────────────────────────────────────────────
+dist/
+build/

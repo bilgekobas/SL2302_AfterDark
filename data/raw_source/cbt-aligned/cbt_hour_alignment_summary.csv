@@ -1,0 +1,2 @@
+raw_rows,sessions_in_raw,sessions_with_meta,sessions_with_ingestion_flag,sessions_flagged_for_review,median_activation_to_ingestion_min_raw,median_correction_hours,min_correction_hours,max_correction_hours,median_abs_alignment_residual_min_after_hour_shift,max_abs_alignment_residual_min_after_hour_shift
+141415,63,63,63,1,12.983333333333333,0.0,-1.0,1.0,0.48333333333333334,23.0

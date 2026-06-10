@@ -1,0 +1,19 @@
+# AfterDark — Python dependencies
+# Install: pip install -r requirements.txt
+# Python >= 3.10 required
+
+# Core analysis
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+statsmodels>=0.14
+
+# Figures
+matplotlib>=3.7
+
+# Data I/O
+openpyxl>=3.1       # Excel session metadata
+
+# ECG processing (ecg_processing/ scripts only)
+edfio>=0.4          # EDF → CSV conversion (primary)
+pyedflib>=0.1.22    # EDF → CSV conversion (legacy xx_ script)
